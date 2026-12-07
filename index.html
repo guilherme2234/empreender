@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#07110c">
+<title>Do Zero ao Negócio — Livro Digital</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+/* ====== EDITE AQUI ====== */
+/* No JS lá embaixo: CHECKOUT_URL (link do checkout da Kiwify) e PRECO */
+:root{--bg:#07100b;--green:#183b29;--gold:#c7a45b;--gold2:#ead49b;--muted:#aab5aa}
+*{box-sizing:border-box}
+html,body{margin:0;font-family:'DM Sans',sans-serif;color:#f6f3e9}
+body{background:radial-gradient(ellipse at 50% 0,#1b3c29 0,#0b1910 45%,#050a07 100%);min-height:100vh}
+.wrap{max-width:960px;margin:auto;padding:28px 20px 60px}
+.brand{text-align:center;font-size:11px;letter-spacing:.24em;font-weight:700;color:var(--gold2)}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center;margin-top:34px}
+.cover{aspect-ratio:3/4;max-width:320px;margin:auto;width:100%;border:1px solid var(--gold);border-radius:6px;background:linear-gradient(160deg,#244c34,#0b1910);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;box-shadow:0 30px 50px #000a,inset 0 0 0 8px #0b191055}
+.cover .orn{color:var(--gold);font-size:28px}
+.cover h2{font:800 34px/1.1 'Playfair Display',serif;margin:14px 0 6px}
+.cover h2 span{color:var(--gold2)}
+.cover small{letter-spacing:.2em;font-size:10px;color:var(--muted)}
+.eyebrow{font-size:10px;letter-spacing:.28em;color:var(--gold);font-weight:700}
+h1{font:700 clamp(28px,4.5vw,42px)/1.12 'Playfair Display',serif;margin:10px 0 14px}
+p.sub{color:#c3cdc3;font-size:15px;line-height:1.6;margin:0 0 22px}
+.price{display:flex;align-items:baseline;gap:10px;margin-bottom:6px}
+.price b{font:700 44px 'Playfair Display',serif;color:var(--gold2)}
+.price span{color:var(--muted);font-size:13px}
+.btn{display:block;text-align:center;text-decoration:none;background:linear-gradient(180deg,#e6c97e,#c7a45b);color:#1a2a1f;font-weight:700;font-size:16px;padding:16px 22px;border-radius:40px;box-shadow:0 10px 24px #c7a45b33;transition:.2s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.05)}
+.pix{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:12px;font-size:12px;color:var(--muted)}
+.pix i{font-style:normal;background:#32bcad;color:#04332e;font-weight:700;border-radius:5px;padding:2px 7px;font-size:11px}
+section{margin-top:56px}
+h3.t{font:700 26px 'Playfair Display',serif;text-align:center;margin:0 0 20px}
+.chap{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:10px}
+.chap div{border:1px solid #ffffff18;background:#0c1b11b8;border-radius:12px;padding:14px 16px;font-size:14px;display:flex;gap:12px;align-items:center}
+.chap em{font-style:normal;color:var(--gold);font-family:'Playfair Display',serif;font-weight:700}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;text-align:center}
+.steps div{border:1px solid #ffffff18;border-radius:14px;padding:20px 16px;background:#0c1b11b8}
+.steps b{display:block;color:var(--gold2);font:700 22px 'Playfair Display',serif;margin-bottom:6px}
+.steps span{font-size:13px;color:#b9c4b9;line-height:1.5}
+.final{text-align:center}
+.final .btn{max-width:420px;margin:18px auto 0}
+footer{text-align:center;margin-top:44px;font-size:11px;color:#7d8a7d}
+@media(max-width:720px){.hero{grid-template-columns:1fr;gap:24px}.cover{max-width:230px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand">✦ DO ZERO AO NEGÓCIO</div>
+
+  <div class="hero">
+    <div class="cover">
+      <div class="orn">✦</div>
+      <h2>Do Zero<br><span>ao Negócio</span></h2>
+      <small>LIVRO DIGITAL INTERATIVO</small>
+    </div>
+    <div>
+      <div class="eyebrow">LIVRO DIGITAL · ACESSO IMEDIATO</div>
+      <h1>Tire sua ideia do papel e construa um negócio com planejamento.</h1>
+      <p class="sub">Finanças, mentalidade, custos e preço, marca, exercícios práticos e um plano de 30 dias. Leia direto no celular ou no computador.</p>
+      <div class="price"><b id="preco">R$ 19,90</b><span>pagamento único</span></div>
+      <a class="btn" id="comprar" href="#">Comprar agora com Pix</a>
+      <div class="pix"><i>PIX</i> Pague de qualquer banco · liberação logo após a confirmação</div>
+    </div>
+  </div>
+
+  <section>
+    <h3 class="t">O que você vai encontrar</h3>
+    <div class="chap">
+      <div><em>01</em> Introdução</div>
+      <div><em>02</em> Mentalidade do dinheiro</div>
+      <div><em>03</em> Organize suas finanças</div>
+      <div><em>04</em> Encontre oportunidades</div>
+      <div><em>05</em> Vendas e crescimento</div>
+      <div><em>06</em> Futuro financeiro</div>
+      <div><em>07</em> Custos, preço e lucro</div>
+      <div><em>08</em> Marca e marketing</div>
+      <div><em>09</em> Exercícios práticos</div>
+      <div><em>10</em> Plano de ação de 30 dias</div>
+    </div>
+  </section>
+
+  <section>
+    <h3 class="t">Como funciona</h3>
+    <div class="steps">
+      <div><b>1</b><span>Clique em comprar e escolha <strong>Pix</strong></span></div>
+      <div><b>2</b><span>Copie o código ou leia o QR Code no app do seu banco</span></div>
+      <div><b>3</b><span>Pagou? O acesso ao livro chega no seu e-mail e é liberado na hora</span></div>
+    </div>
+  </section>
+
+  <section class="final">
+    <h3 class="t">Comece pequeno. Construa com intenção.</h3>
+    <a class="btn" id="comprar2" href="#">Quero meu acesso</a>
+  </section>
+
+  <footer>Pagamento processado com segurança pela Kiwify.</footer>
+</div>
+
+<script>
+// ====== EDITE AQUI ======
+const CHECKOUT_URL = "COLE_AQUI_O_LINK_DO_CHECKOUT_DA_KIWIFY";
+const PRECO = "R$ 19,90";
+
+document.getElementById('preco').textContent = PRECO;
+['comprar','comprar2'].forEach(id => document.getElementById(id).href = CHECKOUT_URL);
+</script>
+</body>
+</html>
